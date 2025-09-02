@@ -1,0 +1,40 @@
+
+.header01{
+    border: 1px solid tomato; /* borde del header*/
+    background-color: tomato; /*color de fondo*/
+    border-radius: 3px; /*borde redondeado*/
+    width: 100%; /* ancho del elemento*/
+    height: 40px; /*alto del elemento*/
+    margin: 5px;
+
+    display: flex;
+    justify-content: end;
+}
+    
+.menu01{
+    width: 20%;
+    background-color: yellow;
+}
+.cuerpo01{
+    display: flex;
+}
+.main02{
+    background-color: rgb(29, 84, 237);
+    width: 80%;
+}
+.aside{
+    background-color: rgb(3, 177, 225);
+    width: 20%;
+}
+.contenidoizq{
+    background-color: rgb(1, 104, 1);
+    margin: 3px;
+}
+.footermain{
+    background-color: rgb(243, 73, 234);
+}
+.secciones{
+    background-color: rgb(78, 226, 202);
+    margin:8px;
+    border-radius: 3px;
+}
